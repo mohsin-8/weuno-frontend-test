@@ -1,13 +1,43 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+:root {
+  --white-color: #ffffff;
+  --gradient-golden: linear-gradient(180deg, #AD8749 0%, #DCBB75 100%);
+}
+
+body {
+  font-family: "Inter", sans-serif !important;
+  background: linear-gradient(97deg, #283606 0%, #0F1500 100%);
+}
+
+.para {
+  color: var(--white-color);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.same-heading {
+  font-size: 50px;
+  font-weight: 400;
+  color: var(--white-color);
+  font-family: "Playfair Display", serif;
+}
+
+.same-btn {
+  text-decoration: none;
+  color: var(--white-color);
+  font-size: 16px;
+  font-weight: 400;
+  background: var(--gradient-golden);
+  padding: 16px 16px 16px 30px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
 }

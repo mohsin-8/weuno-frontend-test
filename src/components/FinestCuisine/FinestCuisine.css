@@ -1,0 +1,56 @@
+.finest-cuisine-sec {
+    padding: 100px 0px;
+}
+
+.finest-cuisine-sec .finest-cuisine-content {
+    text-align: center;
+}
+
+.finest-cuisine-sec .finest-cuisine-content p {
+    width: 48rem;
+    margin: 20px auto 0px auto;
+}
+
+.finest-cuise-boxes {
+    margin-top: 80px;
+}
+
+.finest-cuise-box {
+    background-color: #303b13;
+    padding: 10px 10px 30px 10px;
+    margin-bottom: 30px;
+    border-radius: 38px;
+    transition: all 0.3s ease-in-out;
+}
+
+.finest-cuise-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.finest-cuise-box img {
+    width: 100%;
+}
+
+.finest-cuise-box .finest-cuise-box-content {
+    padding: 15px 30px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.finest-cuise-box .finest-cuise-box-content h3 {
+    font-size: 30px;
+}
+
+.finest-cuise-box .finest-cuise-box-content p {
+    letter-spacing: 2.6px;
+    background-color: #AD8749;
+    padding: 5px 18px;
+    border-radius: 100px;
+    font-size: 13px;
+}
+
+.finest-cuise-boxes a {
+    text-decoration: none;
+}

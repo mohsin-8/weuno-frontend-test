@@ -1,0 +1,20 @@
+.find-your-place-image img {
+    width: 100%;
+}
+
+.find-your-place-content h3 {
+    color: var(--white-color);
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2.6px;
+    margin-bottom: 24px;
+}
+
+.find-your-place-content h2 {
+    margin-bottom: 24px;
+}
+
+.find-your-place-content p {
+    width: 24rem;
+}

@@ -1,0 +1,34 @@
+.book-ticket-content h2 {
+    margin-bottom: 38px;
+}
+
+.book-ticket-slides {
+    margin-top: 65px;
+}
+
+.book-ticket-box {
+    text-align: center;
+}
+
+.book-ticket-box h3 {
+    font-size: 30px;
+    margin-top: 22px;
+}
+
+.book-ticket-content {
+    padding-left: 100px;
+}
+
+.book-ticket-slides {
+    padding-left: 100px;
+}
+
+@media(max-width: 992px) {
+    .book-ticket-content {
+        padding-left: 24px;
+    }
+
+    .book-ticket-slides {
+        padding-left: 24px;
+    }
+}

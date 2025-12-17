@@ -1,0 +1,73 @@
+.main-header {
+    position: absolute;
+    z-index: 11;
+    left: 0;
+    top: 20px;
+    width: 100%;
+}
+
+.top-extra-links .top-extra-links-ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 22px;
+    list-style-type: none;
+    margin-bottom: 0;
+    padding-left: 0;
+}
+
+.main-header .login-btn {
+    color: var(--white-color);
+    font-size: 16px;
+    font-weight: 400;
+    background: var(--gradient-golden);
+    padding: 14px 50px;
+    border-radius: 16px;
+    text-decoration: none;
+}
+
+.main-header .ReactFlagsSelect-module_selectBtn__19wW7 {
+    color: #fff;
+    border: none;
+}
+
+.main-header .ReactFlagsSelect-module_selectBtn__19wW7:after {
+    border-top-color: #fff;
+    border-bottom-color: #fff;
+}
+
+.main-header .header-nav {
+    border-top: 0.5px solid rgb(83 81 81);
+    border-bottom: 0.5px solid rgb(83 81 81);
+    padding: 13px 0px;
+    margin-top: 20px;
+}
+
+.main-header .header-nav ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+}
+
+.main-header .header-nav ul li a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--white-color);
+    letter-spacing: 2.6px;
+    transition: all ease 0.3s;
+}
+
+.main-header .header-nav ul li a:hover {
+    color: #DCBB75;
+}
+
+@media(max-width: 1199px) {
+    .main-header .login-btn {
+        padding: 12px 40px;
+    }
+}

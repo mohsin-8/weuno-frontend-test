@@ -1,0 +1,60 @@
+.endless-possibility-sec {
+    padding: 64px 0px 100px;
+}
+
+.endless-possibility-content {
+    text-align: center;
+}
+
+.endless-possibility-content h2 {
+    margin-bottom: 12px;
+}
+
+.endless-possibility-content p {
+    width: 48rem;
+    margin: 0 auto 60px;
+}
+
+.endless-possibility-video-frame {
+    position: relative;
+    z-index: 1;
+}
+
+.endless-possibility-video-frame .endless-possibility-video-icon button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    background-color: var(--white-color);
+    border: none;
+    outline: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 100px;
+}
+
+.endless-ticket-card .endless-ticket-card-content h3 {
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.endless-ticket-card .endless-ticket-card-content h4 {
+    color: var(--white-color);
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 2.6px;
+    margin-bottom: 25px;
+}
+
+.endless-ticket-card {
+    padding: 37px 30px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #303b13;
+    backdrop-filter: blur(40px);
+    border-radius: 25px;
+    width: 56rem;
+    margin: 0 auto;
+}

@@ -1,0 +1,126 @@
+.footer {
+    border-top: 0.5px solid rgb(83 81 81);
+    padding: 50px 0px 0px;
+}
+
+.join-us-download-image {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.join-us-download h3 {
+    color: var(--white-color);
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    letter-spacing: 2.6px;
+}
+
+.footer .footer-body {
+    margin-top: 74px;
+}
+
+.footer-body h3 {
+    color: var(--white-color);
+    font-size: 13px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    letter-spacing: 2.6px;
+}
+
+.footer-body ul {
+    list-style-type: none;
+    padding-left: unset;
+}
+
+.footer-body ul li a {
+    color: var(--white-color);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    transition: all ease 0.3s;
+}
+
+.footer-body ul li a:hover {
+    color: #AD8749;
+}
+
+.footer-body ul li {
+    color: var(--white-color);
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.footer-bottom .footer-logo-social .top-extra-links-ul {
+    list-style-type: none;
+    padding-left: unset;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 35px;
+}
+
+.footer-bottom .footer-logo-social .top-extra-links-ul li a {
+    transition: all ease 0.3s;
+}
+
+.footer-bottom .footer-logo-social .top-extra-links-ul li a:hover svg {
+    fill: #AD8749;
+}
+
+.footer .footer-logo-social {
+    margin-top: 52px;
+    margin-bottom: 52px;
+}
+
+.footer-terms {
+    margin-bottom: 50px;
+}
+
+.footer-terms ul.terms-ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+}
+
+.footer-terms ul.terms-ul li a {
+    color: var(--white-color);
+    font-size: 15px;
+    font-weight: 400;
+    text-decoration: none;
+    transition: all ease 0.3s;
+}
+
+.footer-terms ul.terms-ul li a:hover {
+    color: #AD8749;
+}
+
+.footer-terms ul.terms-ul li {
+    color: var(--white-color);
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.footer-terms ul.payment-card-listing {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+@media(max-width:992px) {
+    .join-us-download-image a img {
+        width: 100%;
+    }
+}

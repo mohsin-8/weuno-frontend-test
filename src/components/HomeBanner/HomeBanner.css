@@ -1,0 +1,82 @@
+.home-banner {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 220px 0px 50px;
+    position: relative;
+    z-index: 1;
+    transition: background-image 0.8s ease-in-out;
+}
+
+.home-banner::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 50%;
+    height: 100%;
+    background: #000000;
+    opacity: 52%;
+    left: 0;
+    top: 0;
+}
+
+.home-banner-slides h4 {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--white-color);
+}
+
+.home-banner-slides h1 {
+    font-size: 68px;
+    font-weight: 400;
+    font-family: "Playfair Display", serif;
+    color: var(--white-color);
+    line-height: 76px;
+    margin: 18px 0px 26px;
+}
+
+.home-banner-slides p {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--white-color);
+}
+
+.home-banner-slides .home-banner-btn {
+    display: flex;
+    align-items: center;
+    margin-top: 45px;
+}
+
+.home-banner-slides .home-banner-btn a {
+    text-decoration: none;
+    text-transform: capitalize;
+    color: var(--white-color);
+    font-size: 16px;
+    font-weight: 400;
+    background: var(--gradient-golden);
+    padding: 16px 16px 16px 30px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-banner-slides .swiper-horizontal>.swiper-pagination-bullets,
+.swiper-pagination-horizontal.swiper-pagination-bullets {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 60px;
+    position: unset !important;
+}
+
+.home-banner-slides .swiper-horizontal>.swiper-pagination-bullets,
+.swiper-pagination-horizontal.swiper-pagination-bullets .swiper-pagination-bullet {
+    background: #a1a1a1;
+    width: 10px;
+    height: 10px;
+}
+
+.home-banner-slides .swiper-horizontal>.swiper-pagination-bullets,
+.swiper-pagination-horizontal.swiper-pagination-bullets .swiper-pagination-bullet-active {
+    background: var(--white-color) !important;
+}
