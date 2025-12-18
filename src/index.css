@@ -40,4 +40,18 @@ body {
   display: flex;
   align-items: center;
   gap: 50px;
+  transition: all 0.3s ease;
+}
+
+.same-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.same-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.same-btn:hover svg {
+  transform: translateX(5px);
 }

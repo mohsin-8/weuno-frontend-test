@@ -3,7 +3,7 @@ import "./Navbar.css";
 import { Link } from 'react-router-dom';
 import { FaXTwitter, FaTiktok, FaBars } from "react-icons/fa6";
 import { AiFillInstagram } from "react-icons/ai";
-import { FaSnapchatGhost, FaTimes } from "react-icons/fa";
+import { FaSnapchatGhost } from "react-icons/fa";
 import ReactFlagsSelect from "react-flags-select";
 
 const Navbar = () => {
