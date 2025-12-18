@@ -188,9 +188,9 @@
         margin-bottom: 2rem;
     }
 
-.footer-bottom .footer-logo-social .top-extra-links-ul {
-    gap: 20px;
-}
+    .footer-bottom .footer-logo-social .top-extra-links-ul {
+        gap: 20px;
+    }
 
     .footer-bottom .footer-logo-social .top-extra-links-ul li svg {
         width: 20px;
