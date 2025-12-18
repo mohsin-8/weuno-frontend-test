@@ -18,3 +18,34 @@
 .find-your-place-content p {
     width: 24rem;
 }
+
+@media(max-width:768px) {
+    .find-your-place-sec {
+        padding: 50px 0px;
+    }
+
+    .find-your-place-content p {
+        width: 100%;
+    }
+}
+
+@media (max-width: 575px) {
+    .find-your-place-sec .row {
+        flex-direction: column-reverse;
+    }
+}
+
+@media (max-width: 440px) {
+    .find-your-place-content h2 {
+        font-size: 47px;
+    }
+}
+
+@media (max-width: 390px) {
+    .find-your-place-content h2 {
+        font-size: 40px;
+    }
+    .find-your-place-sec {
+        padding: 30px 0px 0px;
+    }
+}

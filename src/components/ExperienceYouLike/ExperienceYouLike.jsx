@@ -35,6 +35,50 @@ const ExperienceYouLike = () => {
                                 disableOnInteraction: false,
                             }}
                             modules={[Autoplay]}
+                            breakpoints={{
+                                1440: {
+                                    slidesPerView: 3
+                                },
+                                1366: {
+                                    slidesPerView: 3
+                                },
+                                1330: {
+                                    slidesPerView: 3
+                                },
+                                1300: {
+                                    slidesPerView: 3
+                                },
+                                1199: {
+                                    slidesPerView: 3
+                                },
+                                992: {
+                                    slidesPerView: 3
+                                },
+                                768: {
+                                    slidesPerView: 3
+                                },
+                                575: {
+                                    slidesPerView: 2
+                                },
+                                440: {
+                                    slidesPerView: 2
+                                },
+                                428: {
+                                    slidesPerView: 2
+                                },
+                                400: {
+                                    slidesPerView: 2
+                                },
+                                390: {
+                                    slidesPerView: 2
+                                },
+                                375: {
+                                    slidesPerView: 2
+                                },
+                                360: {
+                                    slidesPerView: 2
+                                }
+                            }}
                             className="experienceSwiper"
                         >
                             <SwiperSlide>

@@ -80,3 +80,30 @@
 .swiper-pagination-horizontal.swiper-pagination-bullets .swiper-pagination-bullet-active {
     background: var(--white-color) !important;
 }
+
+@media(max-width: 768px) {
+    .home-banner::before {
+        width: 100%;
+    }
+}
+
+@media(max-width: 440px) {
+    .home-banner {
+        padding: 150px 0px 50px;
+    }
+
+    .home-banner-slides h1 {
+        font-size: 50px;
+        line-height: 60px;
+    }
+}
+
+@media(max-width: 390px) {
+    .home-banner-slides p {
+        font-size: 14px;
+    }
+
+    .home-banner-slides p br {
+        display: none;
+    }
+}

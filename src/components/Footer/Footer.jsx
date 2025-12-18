@@ -15,6 +15,7 @@ const Footer = () => {
                             <div className="row">
                                 <div className="col-lg-8">
                                     <div className='join-us-content'>
+                                        <Link to={"/"}><img className='footer-logo-mobile' src="/images/logo.png" alt="Footer Logo" /></Link>
                                         <h2 className='same-heading'>Join us for an <br /> unforgettable experience</h2>
                                     </div>
                                 </div>
@@ -74,10 +75,10 @@ const Footer = () => {
                                 <div className="col-lg-12">
                                     <div className='footer-logo-social'>
                                         <div className="row align-items-end">
-                                            <div className="col-lg-6">
+                                            <div className="col-lg-6 col-md-6">
                                                 <Link to={"/"}><img src="/images/logo.png" alt="Footer Logo" /></Link>
                                             </div>
-                                            <div className="col-lg-6">
+                                            <div className="col-lg-6 col-md-6">
                                                 <ul className='top-extra-links-ul'>
                                                     <li><Link to={"/"}><FaTiktok color='#a1a1a1' size={30} /></Link></li>
                                                     <li><Link to={"/"}><AiFillInstagram color='#a1a1a1' size={30} /></Link></li>
@@ -88,15 +89,15 @@ const Footer = () => {
                                         </div>
                                     </div>
                                     <div className='footer-terms'>
-                                        <div className="row">
-                                            <div className="col-lg-8">
+                                    <div className="row align-items-center">
+                                            <div className="col-lg-8 col-md-8">
                                                 <ul className='terms-ul'>
                                                     <li><Link to={"/"}>Terms & Conditions</Link></li>
                                                     <li><Link to={"/"}>Privacy Policy</Link></li>
                                                     <li>©2025 The Groves for Entertainment</li>
                                                 </ul>
                                             </div>
-                                            <div className="col-lg-4">
+                                            <div className="col-lg-4 col-md-4">
                                                 <ul className='payment-card-listing'>
                                                     <li><img src="/images/visa.png" alt="visa" /></li>
                                                     <li><img src="/images/mastercard.png" alt="mastercard" /></li>

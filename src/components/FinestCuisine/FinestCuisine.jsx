@@ -17,7 +17,7 @@ const FinestCuisine = () => {
                         </div>
                         <div className='finest-cuise-boxes'>
                             <div className="row">
-                                <div className="col-lg-6">
+                                <div className="col-lg-6 col-md-6 col-12">
                                     <Link to={"/"}>
                                         <div className='finest-cuise-box'>
                                             <img src="/images/vida-vera.png" alt="vida-vera" />
@@ -31,7 +31,7 @@ const FinestCuisine = () => {
                                         </div>
                                     </Link>
                                 </div>
-                                <div className="col-lg-6">
+                                <div className="col-lg-6 col-md-6 col-12">
                                     <Link to={"/"}>
                                         <div className='finest-cuise-box'>
                                             <img src="/images/zama-zulu.png" alt="vida-vera" />
@@ -45,7 +45,7 @@ const FinestCuisine = () => {
                                         </div>
                                     </Link>
                                 </div>
-                                <div className="col-lg-6">
+                                <div className="col-lg-6 col-md-6 col-12">
                                     <Link to={"/"}>
                                         <div className='finest-cuise-box'>
                                             <img src="/images/khawaja-yanni.png" alt="vida-vera" />
@@ -59,7 +59,7 @@ const FinestCuisine = () => {
                                         </div>
                                     </Link>
                                 </div>
-                                <div className="col-lg-6">
+                                <div className="col-lg-6 col-md-6 col-12">
                                     <Link to={"/"}>
                                         <div className='finest-cuise-box'>
                                             <img src="/images/yamagata.png" alt="vida-vera" />

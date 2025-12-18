@@ -119,8 +119,81 @@
     gap: 8px;
 }
 
+.join-us-content .footer-logo-mobile {
+    display: none;
+}
+
 @media(max-width:992px) {
     .join-us-download-image a img {
         width: 100%;
+    }
+}
+
+@media(max-width:768px) {
+    .footer-terms ul.terms-ul {
+        gap: 11px;
+    }
+
+    .footer-terms ul.terms-ul li {
+        font-size: 13px;
+    }
+
+    .footer-terms ul.terms-ul li a {
+        font-size: 13px;
+    }
+}
+
+@media(max-width:575px) {
+    .join-us-content .footer-logo-mobile {
+        display: block;
+        margin-bottom: 30px;
+    }
+
+    .footer-bottom .footer-logo-social .top-extra-links-ul {
+        justify-content: flex-start;
+    }
+
+    .footer-terms ul.terms-ul {
+        display: block;
+    }
+
+    .footer-terms ul.payment-card-listing {
+        justify-content: flex-start;
+    }
+
+    .footer-terms ul.terms-ul li {
+        margin-bottom: 15px;
+    }
+}
+
+@media(max-width:440px) {
+    .footer-logo-social img {
+        display: none;
+    }
+}
+
+@media(max-width:414px) {
+    .top-header-logo a img {
+        width: 190px;
+    }
+}
+
+@media(max-width:390px) {
+    .join-us-content h2 {
+        font-size: 40px;
+        margin-bottom: 40px;
+    }
+
+    .footer-body ul {
+        margin-bottom: 2rem;
+    }
+
+.footer-bottom .footer-logo-social .top-extra-links-ul {
+    gap: 20px;
+}
+
+    .footer-bottom .footer-logo-social .top-extra-links-ul li svg {
+        width: 20px;
+        height: 20px;
     }
 }

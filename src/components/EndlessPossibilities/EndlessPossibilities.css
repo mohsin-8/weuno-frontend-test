@@ -58,3 +58,54 @@
     width: 56rem;
     margin: 0 auto;
 }
+
+@media(max-width:768px) {
+    .endless-possibility-content p {
+        width: 100%;
+    }
+
+    .endless-possibility-video-frame img {
+        width: 100%;
+    }
+
+    .endless-ticket-card {
+        width: 100%;
+    }
+}
+
+@media(max-width:440px) {
+    .endless-ticket-card {
+        display: block;
+    }
+
+    .endless-ticket-card-link {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    .endless-ticket-card {
+        padding: 37px 30px 30px;
+        margin-top: 20px;
+    }
+
+    .endless-possibility-sec {
+        padding: 64px 0px 50px;
+    }
+}
+
+@media(max-width:414px) {
+    .endless-possibility-content h2 {
+        font-size: 45px;
+    }
+}
+
+@media(max-width:390px) {
+    .endless-possibility-content h2 {
+        font-size: 40px;
+    }
+
+    .endless-possibility-sec {
+        padding: 50px 0px;
+    }
+}

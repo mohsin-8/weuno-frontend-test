@@ -8,10 +8,10 @@ const FindYourPlace = () => {
         <section className='find-your-place-sec'>
             <div className="container">
                 <div className="row align-items-center">
-                    <div className="col-lg-6">
+                    <div className="col-lg-6 col-md-6 col-12">
                         <div className='find-your-place-image'><img src="/images/map.png" alt="map" /></div>
                     </div>
-                    <div className="col-lg-6">
+                    <div className="col-lg-6 col-md-6 col-12">
                         <div className='find-your-place-content'>
                             <h3>EXPERIENCE THE GROVES</h3>
                             <h2 className='same-heading'>Find your place</h2>

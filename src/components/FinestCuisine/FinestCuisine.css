@@ -54,3 +54,53 @@
 .finest-cuise-boxes a {
     text-decoration: none;
 }
+
+@media(max-width: 768px) {
+    .finest-cuisine-sec .finest-cuisine-content p {
+        width: 100%;
+    }
+
+    .finest-cuise-box .finest-cuise-box-content {
+        padding: 15px 0px 0px;
+    }
+}
+
+@media(max-width: 440px) {
+    .finest-cuisine-sec .finest-cuisine-content {
+        text-align: start;
+    }
+
+    .finest-cuisine-sec .finest-cuisine-content p {
+        display: none;
+    }
+
+    .finest-cuise-boxes {
+        margin-top: 30px;
+    }
+
+    .finest-cuisine-sec {
+        padding: 50px 0px;
+    }
+
+    .finest-cuisine-content h2 {
+        font-size: 47px;
+    }
+}
+
+@media(max-width: 414px) {
+    .finest-cuisine-content h2 {
+        font-size: 45px;
+    }
+}
+
+@media(max-width: 390px) {
+    .finest-cuisine-content h2 {
+        font-size: 40px;
+    }
+}
+
+@media(max-width: 360px) {
+    .finest-cuisine-content h2 {
+        font-size: 37px;
+    }
+}

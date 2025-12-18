@@ -32,3 +32,43 @@
         padding-left: 24px;
     }
 }
+
+@media(max-width: 575px) {
+    .book-ticket-content {
+        padding-left: 0;
+    }
+
+    .book-ticket-slides {
+        padding-left: 0px;
+    }
+}
+
+@media(max-width: 440px) {
+    .book-ticket-content h2 {
+        font-size: 47px;
+    }
+}
+
+@media(max-width: 414px) {
+    .book-ticket-content h2 {
+        font-size: 45px;
+    }
+}
+
+@media(max-width: 390px) {
+    .book-ticket-content h2 {
+        font-size: 40px;
+    }
+}
+
+@media(max-width: 375px) {
+    .book-ticket-box h3 {
+        font-size: 25px;
+    }
+}
+
+@media(max-width: 360px) {
+    .book-ticket-content h2 {
+        font-size: 37px;
+    }
+}

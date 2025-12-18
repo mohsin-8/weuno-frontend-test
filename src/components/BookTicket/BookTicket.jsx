@@ -34,6 +34,50 @@ const BookTicket = () => {
                                     disableOnInteraction: false,
                                 }}
                                 modules={[Autoplay]}
+                                breakpoints={{
+                                    1440: {
+                                        slidesPerView: 4
+                                    },
+                                    1366: {
+                                        slidesPerView: 4
+                                    },
+                                    1330: {
+                                        slidesPerView: 4
+                                    },
+                                    1300: {
+                                        slidesPerView: 4
+                                    },
+                                    1199: {
+                                        slidesPerView: 4
+                                    },
+                                    992: {
+                                        slidesPerView: 4
+                                    },
+                                    768: {
+                                        slidesPerView: 4
+                                    },
+                                    575: {
+                                        slidesPerView: 2
+                                    },
+                                    440: {
+                                        slidesPerView: 2
+                                    },
+                                    428: {
+                                        slidesPerView: 2
+                                    },
+                                    400: {
+                                        slidesPerView: 2
+                                    },
+                                    390: {
+                                        slidesPerView: 2
+                                    },
+                                    375: {
+                                        slidesPerView: 2
+                                    },
+                                    360: {
+                                        slidesPerView: 2
+                                    }
+                                }}
                                 className="mySwiper"
                             >
                                 <SwiperSlide>
